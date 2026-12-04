@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/daufuskiebargeservices-com/sitemap.xml
+Sitemap: https://daufuskiebargeservices.com/sitemap.xml
