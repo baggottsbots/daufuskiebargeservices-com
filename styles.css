@@ -156,6 +156,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn:hover,.sis a:hover{transform:none}}
 
 
+@media(max-width:900px){.nav-inner{padding-block:14px}}
 .hero-photo{align-items:center}
 .hero-photo h1{max-width:13ch}
 .deck{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 62%;border-radius:var(--radius);margin-top:24px;box-shadow:var(--shadow-lg)}
